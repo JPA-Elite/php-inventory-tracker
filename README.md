@@ -31,6 +31,7 @@ If you prefer a fresh install instead of the bundled vendor folder:
 
 ```
 composer install
+npm install
 cp .env.example .env
 php artisan key:generate
 php artisan migrate
