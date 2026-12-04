@@ -1,0 +1,32 @@
+body {
+    background-color: #f6f7f9;
+}
+
+.card {
+    border: 1px solid #e3e5e8;
+}
+
+.table > :not(caption) > * > * {
+    padding: 0.6rem 0.75rem;
+}
+
+.table thead th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    color: #5b6570;
+}
+
+.edit-field.is-invalid {
+    background-image: none;
+}
+
+#products-rows .btn-link {
+    text-decoration: none;
+}
+
+@media (max-width: 767.98px) {
+    .table {
+        font-size: 0.9rem;
+    }
+}
